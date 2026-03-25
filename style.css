@@ -1,0 +1,142 @@
+
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color:black;
+}
+.box-01 {
+    width: 1000px;
+    height: 550px;
+    background-color:springgreen;
+    margin: 50px 200px auto;
+}
+.box-02 {
+    width: 530px;
+    height: 470px;
+    background-color:white;
+    top: 50px; 
+    right: -250px;
+    position: relative;
+}
+.box-03 {
+     width: 270px;
+    height: 400px;
+    background-color:rgba(126, 252, 0, 0.945);
+    position: relative;
+    top: -400px;
+    right: 40px;
+}
+div img {
+     width:200px;
+    height: 300px;
+    
+    position: relative;
+   
+    
+}
+.boxes-02 {
+    width: 270px;
+    height:55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 0px 10px;
+  margin-top: 30px;
+  background-color: beige;
+  position: fixed;
+ 
+}
+.icon {
+    position: absolute;
+    top: 10px;
+    color: beige;
+}
+.icon-01 {
+     position: absolute;
+    top: 10px;
+    right: 10px;
+     color: beige;
+}
+
+.box {
+  width: 40px;
+  height: 40px;
+  background: #eee;
+  border: 1px solid black;
+  display: flex;
+ 
+  padding: -20px -10px;
+ 
+}
+.box img {
+     width: 40px;
+  height: 40px;
+}
+.h-01 {
+   padding-left: 250px;
+   padding-top: 25px;
+}
+.p-01 {
+      padding-left: 250px;
+   padding-top: 10px;
+   color: gray;
+}
+.p-02 {
+    padding-left: 250px;
+   padding-top: 20px;
+   color: red;
+   font-size: 50px;
+}
+.p-03 {
+    padding-left: 250px;
+   padding-top: 20px;
+   color: gray;
+}
+.boxes-01 {
+   
+    height: 55px;
+     margin: 20px 200px auto;
+     padding-left: 20px;
+  display: flex;
+  gap: 2x;
+ align-items: center;
+  position: relative;
+  
+}
+.box-05 {
+  width: 30px;
+  height: 30px;
+  background: #eee;
+  border: 1px solid white;
+  display: flex;
+  
+ margin-left: 30px;
+ position: relative;
+ 
+}
+.box-05 img {
+     width: 30px;
+  height: 30px;
+}
+.order {
+    padding-left: 250px;
+   padding-top: 20px;
+   color: gray;
+}
+.unodered {
+     color:black;
+}
+.button {
+    display: block;
+    float: none;
+    margin: 20px 250px auto;
+    width: 200px;
+  height: 40px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+}
